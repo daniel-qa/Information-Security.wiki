@@ -29,3 +29,17 @@
 [Sonarqube](https://www.sonarqube.org/downloads/)
 
 是一個開源的代碼品質管理系統
+
+```
+安裝方式
+SonarQube 支援跨平台，安裝方式也相單簡單，至官方 GitHub 專案位置下載並解壓縮後，執行啟動指令檔即可運作起來。
+
+# on linux
+bin/linux-x86-64/sonar.sh start 
+# on macOS
+bin/macosx-universal-64/sonar.sh start
+# on Windows
+bin\windows-x86-64\StartSonar.bat 
+接著，使用瀏覽器連接至 http://localhost:9000/ 即可進入使用。
+
+```
