@@ -7,11 +7,16 @@
 弱點掃描和滲透測試分別適用在什麼情況？以及常見的檢測工具分別有哪些？簡單說明如下：
 
 弱點掃描
-主要用在修補作業系統服務層、網頁伺服器、網頁服務元件、網頁應用程式、開放原始碼的網頁應用程式碼、網站管理後台的漏洞。弱點掃描有針對網站（網頁）和系統弱點掃描，網站（網頁）弱點掃描，採用工具主要有Acunetix、Web Vulnerability Scanner；系統弱點掃描工具為Tenable Nessus Professional。
+主要用在修補作業系統服務層、網頁伺服器、網頁服務元件、網頁應用程式、開放原始碼的網頁應用程式碼、網站管理後台的漏洞。
+弱點掃描有針對網站（網頁）和系統弱點掃描，網站（網頁）弱點掃描，採用工具主要有Acunetix、Web Vulnerability Scanner；
+系統弱點掃描工具為Tenable Nessus Professional。
 
 滲透測試
-攻擊者透過企業的應用程式，使用不同路徑損害組織的商業機密或資產，每個路徑都代表著一種風險，可能造成企業或大或小的損失。企業應隨時檢視可能遭受的威脅、攻擊媒介、安全漏洞等，才能對組織的商業機密和業務影響作出有效的評估。
+攻擊者透過企業的應用程式，使用不同路徑損害組織的商業機密或資產，每個路徑都代表著一種風險，可能造成企業或大或小的損失。
+企業應隨時檢視可能遭受的威脅、攻擊媒介、安全漏洞等，才能對組織的商業機密和業務影響作出有效的評估。
 
-掃描檢測工具主要有Acunetix、Web Vulnerability Scanner、Tenable Nessus Professional等網站安全檢測工具，其它還有像是Burp Suite、Metasploit、Nmap、Brutus、Canvas等。此外，針對開放原始碼的安全測試方法則有OSSTMM、ISSAF、NIST、OWASP。
+掃描檢測工具主要有Acunetix、Web Vulnerability Scanner、Tenable Nessus Professional等網站安全檢測工具，
+其它還有像是Burp Suite、Metasploit、Nmap、Brutus、Canvas等。
+此外，針對開放原始碼的安全測試方法則有OSSTMM、ISSAF、NIST、OWASP。
 
 ```
