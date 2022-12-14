@@ -40,6 +40,8 @@ bin/linux-x86-64/sonar.sh start
 bin/macosx-universal-64/sonar.sh start
 # on Windows
 bin\windows-x86-64\StartSonar.bat 
-接著，使用瀏覽器連接至 http://localhost:9000/ 即可進入使用。
+
+接著，使用瀏覽器連接至 
+http://localhost:9000/ 即可進入使用。
 
 ```
