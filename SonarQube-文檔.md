@@ -4,4 +4,4 @@
 
 * Sonar, by default, creates an **Administrator account** with username **admin** and password **admin**.
 
-* [GitLab](https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html)
+* [GitLab Personal access tokens](https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html)
