@@ -7,3 +7,5 @@
 * [GitLab Personal access tokens](https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html)
 
 * [SonarScanner](https://docs.sonarqube.org/latest/analyzing-source-code/scanners/sonarscanner/)
+
+Visit the [official documentation of the Scanner](https://redirect.sonarsource.com/doc/download-scanner.html) to download the latest version, and add the bin directory to the %PATH% environment variable
