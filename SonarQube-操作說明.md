@@ -7,3 +7,17 @@
 
 
 * 官網上下載最重要的分析工具 [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)，這套 scanner 就是負責檢測程式碼的工具。
+
+
+下载并解压Linux平台的扫描器
+将 bin 目录添加到 PATH 环境变量
+
+在你的电脑上e执行SonarQube扫描
+使用SonarQube分析是非常简单的。只需要在你的项目目录下执行如下命令。
+```
+sonar-scanner \
+  -Dsonar.projectKey=test-project \
+  -Dsonar.sources=. \
+  -Dsonar.host.url=http://192.168.0.27:9000 \
+  -Dsonar.login=sqp_2e9e00af353fbfb643c075d81f5f971dcc791204
+```
