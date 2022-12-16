@@ -7,6 +7,7 @@
 
 ``` chown -R sonar:sonar ```
 * Start SonarQube
+
 ``` /bin/sonar.sh start ```
 * Sonar, by default, creates an **Administrator account** with username **admin** and password **admin**.
 
