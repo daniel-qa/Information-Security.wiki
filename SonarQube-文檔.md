@@ -1,4 +1,4 @@
-* SonarQube 是一套分析程式碼品質的工具，支援超過 25 種程式語言，如 C/C++、C#/VB.NET、Java、JavaScript、Python…等。
+* SonarQube 是一套**分析程式碼品質的工具**，支援超過 25 種程式語言，如 C/C++、C#/VB.NET、Java、JavaScript、Python…等。
 * 使用 Sonar 開發 
 ![](https://assets-eu-01.kc-usercontent.com/e1f3885c-805a-0150-804f-0996e00cd37d/7ab965c2-7e2b-4316-b2de-60cef7b2f050/dev-cycle.png?w=1456&h=829&auto=format&fit=crop)
 
