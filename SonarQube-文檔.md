@@ -3,6 +3,8 @@
 ![](https://assets-eu-01.kc-usercontent.com/e1f3885c-805a-0150-804f-0996e00cd37d/7ab965c2-7e2b-4316-b2de-60cef7b2f050/dev-cycle.png?w=1456&h=829&auto=format&fit=crop)
 
 * [Install SonarQube](https://www.sonarqube.org/downloads/)
+* linux 環境，創建一個 sonar 帳戶，把 sonar資料夾群組權限改為 sonar
+``` chown -R sonar:sonar ```
 
 * Sonar, by default, creates an **Administrator account** with username **admin** and password **admin**.
 
