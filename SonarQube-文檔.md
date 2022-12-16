@@ -4,6 +4,8 @@
 
 * [SonarQube 操作說明](https://github.com/daniel-qa/Information-Security/wiki/SonarQube-%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E)
 
+## Install SonarQube
+
 * [Install SonarQube](https://www.sonarqube.org/downloads/)
 * linux 環境，創建一個 sonar 帳戶，把 sonar資料夾群組權限改為 sonar
 
