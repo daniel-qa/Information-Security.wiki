@@ -4,6 +4,7 @@
 
 * [Install SonarQube](https://www.sonarqube.org/downloads/)
 * linux 環境，創建一個 sonar 帳戶，把 sonar資料夾群組權限改為 sonar
+
 ``` chown -R sonar:sonar ```
 
 * Sonar, by default, creates an **Administrator account** with username **admin** and password **admin**.
