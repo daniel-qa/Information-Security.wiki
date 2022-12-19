@@ -1,0 +1,1 @@
+Gitlab整合Sonarqube自動檢測程式碼併傳送報告給提交者
