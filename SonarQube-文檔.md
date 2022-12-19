@@ -4,6 +4,8 @@
 
 ## [SonarQube 操作說明](https://github.com/daniel-qa/Information-Security/wiki/SonarQube-%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E)
 
+## [Gitlab整合Sonarqube自動檢測程式碼併傳送報告給提交者]()
+
 ## Install SonarQube
 
 * [Install SonarQube](https://www.sonarqube.org/downloads/)
