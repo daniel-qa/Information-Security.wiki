@@ -1,5 +1,9 @@
-# Gitlab整合Sonarqube自動檢測程式碼併傳送報告給提交者
-https://iter01.com/534966.html
+
+## 配置 SonarQube 使用 gitlab 账号登录(gitlab OAuth)
+```
+```
+
+
 
 使用gitlab-ci、sonarqube、sonar-scanner 實現如下功能
 ```
