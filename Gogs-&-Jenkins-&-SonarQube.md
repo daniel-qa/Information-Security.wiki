@@ -31,3 +31,8 @@ http://192.168.1.2:10000/legend/sokradeo.git
 在Gogs裡面選擇你要與Jenkins掛勾的倉庫，
 
 管理Web鉤子->添加Web鉤子->Gogs
+
+* 設定Webhook內容
+```
+在裡面你可以選擇你想要觸發事件的方法
+```
