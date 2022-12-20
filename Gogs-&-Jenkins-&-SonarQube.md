@@ -38,6 +38,7 @@ http://192.168.1.2:10000/legend/sokradeo.git
 在裡面你可以選擇你想要觸發事件的方法
 ```
 推送地址	http(s)://<你的Jenkins地址>/gogs-webhook/?job=<你的Jenkins專案名>
+密鑰文本	你Jenkins專案設定的密碼
 ```
 
 
