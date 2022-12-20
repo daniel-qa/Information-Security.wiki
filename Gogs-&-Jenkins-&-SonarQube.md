@@ -1,6 +1,8 @@
 
 https://blog.csdn.net/Richardlygo/article/details/112266489
 
+https://ithelp.ithome.com.tw/articles/10211018
+
 https://plugins.jenkins.io/git/
 
 ## Gogs+Jenkins
@@ -35,4 +37,11 @@ http://192.168.1.2:10000/legend/sokradeo.git
 * 設定Webhook內容
 ```
 在裡面你可以選擇你想要觸發事件的方法
+
 ```
+推送地址	http(s)://<你的Jenkins地址>/gogs-webhook/?job=<你的Jenkins專案名>
+```
+
+
+
+
