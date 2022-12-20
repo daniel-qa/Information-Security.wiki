@@ -12,7 +12,7 @@ ex:
 ```
 http://192.168.1.2:10000/legend/sokradeo.git
 ```
-
+> 再輸入 gogs 帳密
 
 ```
 ```
