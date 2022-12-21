@@ -12,8 +12,13 @@ https://ithelp.ithome.com.tw/articles/10211018
 
 設定原始碼管理
 
+輸入你Git的位置->Add->Jenkins
+
 ![](https://github.com/daniel-qa/Information-Security/blob/main/PIC/jenkins-git-Credentials.png?raw=true)
 
-輸入你Git的位置->Add->Jenkins
+輸入Gogs帳號->Gogs密碼->Add
+
+![](https://github.com/daniel-qa/Information-Security/blob/main/PIC/jenkins-git-Credentials2.png?raw=true)
+
 
 
