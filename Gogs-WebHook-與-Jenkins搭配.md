@@ -12,6 +12,8 @@ https://ithelp.ithome.com.tw/articles/10211018
 
 設定原始碼管理
 
+![](https://github.com/daniel-qa/Information-Security/blob/main/PIC/jenkins-git-Credentials.png?raw=true)
+
 輸入你Git的位置->Add->Jenkins
 
 
