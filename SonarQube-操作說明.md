@@ -23,3 +23,9 @@ sonar-scanner \
 ```
 
 * SonarQube 伺服器啟動之後，預設會開啟一個網頁伺服器在 http://localhost:9000/，以瀏覽器開啟這個網址，即可看到 SonarQube 伺服器的登入畫面。
+
+SonarQube 伺服器預設的帳號與密碼為：
+```
+帳號：admin
+密碼：admin
+```
