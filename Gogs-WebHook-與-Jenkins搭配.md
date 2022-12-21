@@ -21,4 +21,11 @@ https://ithelp.ithome.com.tw/articles/10211018
 ![](https://github.com/daniel-qa/Information-Security/blob/main/PIC/jenkins-git-Credentials2.png?raw=true)
 
 
+檢查是否有成功
+
+看到有Gogs Webhook代表你套件有安裝成功然後按儲存
+
+![](https://github.com/daniel-qa/Information-Security/blob/main/PIC/jenkins-webhook.png?raw=true)
+
+
 
