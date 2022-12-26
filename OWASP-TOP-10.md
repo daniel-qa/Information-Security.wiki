@@ -15,3 +15,17 @@ admin 'or 1='1
 > sqlmap
 
 > https://ithelp.ithome.com.tw/articles/10185402
+
+```
+如何執行sqlmap？
+如果您在 UNIX/Linux 系統上運行，請從終端鍵入以下命令：
+
+python sqlmap.py -h
+您還可以看到詳細的幫助消息鍵入：
+
+python sqlmap.py -hh
+如果您在 Windows 系統上運行，請從終端鍵入以下命令：
+
+C:\PythonXX\python.exe sqlmap.py -h
+
+```
