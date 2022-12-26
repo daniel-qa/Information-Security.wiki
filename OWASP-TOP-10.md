@@ -24,6 +24,8 @@ python sqlmap.py -u "https://ies5-rc.teammodel.net/login/student"  --batch --ban
 ```
 > -b, --banner        獲取數據庫管理系統的標識 
 
+需要  api url 有參數，ex: id=1，才能進行檢測
+
 ```
 如何執行sqlmap？
 如果您在 UNIX/Linux 系統上運行，請從終端鍵入以下命令：
