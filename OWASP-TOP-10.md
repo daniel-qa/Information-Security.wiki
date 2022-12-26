@@ -30,6 +30,8 @@ python sqlmap.py -u "https://ies5-rc.teammodel.net/login/student"  --batch --ban
 
 ## 入門
 
+https://blog.csdn.net/qq_44720671/article/details/89080240
+
 * 1 检测注入点是否可用
 
 
