@@ -27,6 +27,12 @@ python sqlmap.py -u "https://ies5-rc.teammodel.net/login/student"  --batch --ban
 需要  api url 有參數，ex: id=1，才能進行檢測
 
 
+
+## 入門
+
+* 1. 检测注入点是否可用
+
+
 ***
 
 ```
