@@ -18,6 +18,11 @@ admin 'or 1='1
 
 [超詳細SQLMap使用攻略及技巧分享](https://tw511.com/a/01/7684.html#h3-18)
 
+* Demo
+```
+python sqlmap.py -u "https://ies5-rc.teammodel.net/login/student"  --batch --banner
+```
+
 ```
 如何執行sqlmap？
 如果您在 UNIX/Linux 系統上運行，請從終端鍵入以下命令：
