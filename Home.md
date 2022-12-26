@@ -1,4 +1,4 @@
-* [產品資安檢測]
+* [產品資安檢測](https://github.com/daniel-qa/Information-Security/wiki/%E8%B3%87%E5%AE%89%E6%AA%A2%E6%B8%AC)
 
 * [OWASP](https://owasp.org/Top10/zh_TW/)
 * [SonarQube 文檔](https://github.com/daniel-qa/Information-Security/wiki/SonarQube-%E6%96%87%E6%AA%94)
