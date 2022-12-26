@@ -22,6 +22,7 @@ admin 'or 1='1
 ```
 python sqlmap.py -u "https://ies5-rc.teammodel.net/login/student"  --batch --banner
 ```
+> -b, --banner        獲取數據庫管理系統的標識 
 
 ```
 如何執行sqlmap？
