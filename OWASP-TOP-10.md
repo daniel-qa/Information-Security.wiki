@@ -16,6 +16,8 @@ admin 'or 1='1
 
 > https://ithelp.ithome.com.tw/articles/10185402
 
+[超詳細SQLMap使用攻略及技巧分享](https://tw511.com/a/01/7684.html#h3-18)
+
 ```
 如何執行sqlmap？
 如果您在 UNIX/Linux 系統上運行，請從終端鍵入以下命令：
