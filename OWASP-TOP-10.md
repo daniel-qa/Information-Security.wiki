@@ -13,4 +13,4 @@ admin 'or 1='1
 
 * 工具
 > sqlmap
-  https://ithelp.ithome.com.tw/articles/10185402
+> https://ithelp.ithome.com.tw/articles/10185402
