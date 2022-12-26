@@ -21,9 +21,11 @@ admin 'or 1='1
 如果您在 UNIX/Linux 系統上運行，請從終端鍵入以下命令：
 
 python sqlmap.py -h
+
 您還可以看到詳細的幫助消息鍵入：
 
 python sqlmap.py -hh
+
 如果您在 Windows 系統上運行，請從終端鍵入以下命令：
 
 C:\PythonXX\python.exe sqlmap.py -h
