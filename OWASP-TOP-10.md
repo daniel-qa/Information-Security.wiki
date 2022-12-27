@@ -11,8 +11,9 @@ admin 'or 1='1
 ```
 即使密碼隨便輸入，也能登入至系統中
 
-* 工具
-> sqlmap
+* 工具  sqlmap
+
+ [sqlmap的使用](https://juejin.cn/post/7066359511891574791)
 
 > https://ithelp.ithome.com.tw/articles/10185402
 
