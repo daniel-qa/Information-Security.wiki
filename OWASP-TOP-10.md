@@ -38,6 +38,13 @@ https://blog.csdn.net/qq_44720671/article/details/89080240
 这里引号内是需要注入的网址，“–current-db”则是获取数据库名
 ```
 
+* 由 chrome 中的 payload ，找出 post 的參數
+
+```
+id: "123", pw: "444"
+```
+
+
 ***
 
 ```
