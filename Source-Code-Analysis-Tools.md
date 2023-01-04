@@ -6,6 +6,11 @@ https://owasp.org/www-community/Source_Code_Analysis_Tools
 
 是一個開源的代碼品質管理系統
 
+* Sonarqube Containerization
+
+
+
+
 ```
 安裝方式
 SonarQube 支援跨平台，安裝方式也相單簡單，至官方 GitHub 專案位置下載並解壓縮後，執行啟動指令檔即可運作起來。
