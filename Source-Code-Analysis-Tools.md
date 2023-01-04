@@ -12,3 +12,7 @@ $ tar -xf insider_2.1.0_linux_x86_64.tar.gz
 $ chmod +x insider
 $ ./insider --tech javascript  --target <projectfolder>
 ```
+* EX
+```
+./insider --tech javascript  --target sokradeo
+```
