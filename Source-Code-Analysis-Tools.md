@@ -6,4 +6,9 @@ https://owasp.org/www-community/Source_Code_Analysis_Tools
 
 * [insider](https://github.com/insidersec/insider)
 ```
+# Check the correct release for your environment
+$ wget https://github.com/insidersec/insider/releases/download/2.1.0/insider_2.1.0_linux_x86_64.tar.gz
+$ tar -xf insider_2.1.0_linux_x86_64.tar.gz 
+$ chmod +x insider
+$ ./insider --tech javascript  --target <projectfolder>
 ```
