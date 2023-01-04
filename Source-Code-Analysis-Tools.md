@@ -4,7 +4,8 @@ https://owasp.org/www-community/Source_Code_Analysis_Tools
 
 
 
-* [insider](https://github.com/insidersec/insider)
+* [insider](https://github.com/insidersec/insider)  
+* 免費版輸出資訊太少
 ```
 # Check the correct release for your environment
 $ wget https://github.com/insidersec/insider/releases/download/2.1.0/insider_2.1.0_linux_x86_64.tar.gz
