@@ -53,5 +53,5 @@ docker pull sonarqube
 ```
 * Run Container
 ```
-docker run -ti -p 9000:9000 sonarqube
+docker run --name sonarqube -ti -p 9000:9000 sonarqube
 ```
