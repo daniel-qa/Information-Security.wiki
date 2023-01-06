@@ -41,7 +41,7 @@ You could then build and try the image with something like:
 $ docker build --tag=sonarqube-custom .
 $ docker run -ti sonarqube-custom
 ```
-* 優雅的停止 Sonarqube 容器
+*  Stop Sonarqube Gracefully
 ```
 docker run --stop-timeout 3600 sonarqube
 ```
