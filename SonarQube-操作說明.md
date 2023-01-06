@@ -29,3 +29,7 @@ SonarQube 伺服器預設的帳號與密碼為：
 帳號：admin
 密碼：admin
 ```
+* 中文語言包
+```
+在 Market 可以安裝
+```
