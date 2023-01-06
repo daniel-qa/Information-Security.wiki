@@ -21,8 +21,8 @@ ulimit -a  : 可列出所有的限制額度
 
 We recommend creating volumes for the following directories:
 ```
-/opt/sonarqube/data: data files, such as the embedded H2 database and Elasticsearch indexes
-/opt/sonarqube/logs: contains SonarQube logs about access, web process, CE process, Elasticsearch logs
+/opt/sonarqube/data: 數據文件
+/opt/sonarqube/logs: log 紀錄
 /opt/sonarqube/extensions: for 3rd party plugins
 ```
 Warning: You cannot use the same volumes on multiple instances of SonarQube.
