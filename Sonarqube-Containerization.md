@@ -51,3 +51,7 @@ docker run --stop-timeout 3600 sonarqube
 ```
 docker pull sonarqube
 ```
+* Run Container
+```
+docker run -ti sonarqube
+```
