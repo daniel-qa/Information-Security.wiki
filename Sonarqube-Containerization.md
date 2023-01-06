@@ -26,3 +26,15 @@ We recommend creating volumes for the following directories:
 /opt/sonarqube/extensions: for 3rd party plugins
 ```
 
+## Dockerfile
+* Customized image
+In some environments, it may make more sense to prepare a custom image containing your configuration. A Dockerfile to achieve this may be as simple as:
+```
+FROM sonarqube:8.9-community
+COPY sonar-custom-plugin-1.0.jar /opt/sonarqube/extensions/
+```
+You could then build and try the image with something like:
+```
+$ docker build --tag=sonarqube-custom .
+$ docker run -ti sonarqube-custom
+```
