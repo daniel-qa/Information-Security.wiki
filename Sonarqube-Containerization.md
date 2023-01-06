@@ -58,3 +58,5 @@ docker run --name sonarqube -ti -p 9000:9000 sonarqube
 ```
 docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data sonarqube
 ```
+
+* [SonarQube 操作說明](https://github.com/daniel-qa/Information-Security/wiki/SonarQube-%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E)
