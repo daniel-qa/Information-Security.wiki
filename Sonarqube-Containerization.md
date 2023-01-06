@@ -45,3 +45,9 @@ $ docker run -ti sonarqube-custom
 ```
 docker run --stop-timeout 3600 sonarqube
 ```
+
+***
+* 拉取 sonarqube 鏡像
+```
+docker pull sonarqube
+```
