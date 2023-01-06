@@ -25,4 +25,4 @@ We recommend creating volumes for the following directories:
 /opt/sonarqube/logs: log 紀錄
 /opt/sonarqube/extensions: for 3rd party plugins
 ```
-Warning: You cannot use the same volumes on multiple instances of SonarQube.
+
