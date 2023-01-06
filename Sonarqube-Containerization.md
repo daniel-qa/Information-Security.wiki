@@ -27,8 +27,11 @@ We recommend creating volumes for the following directories:
 ```
 
 ## Customized image
-* Dockerfile
+
 In some environments, it may make more sense to prepare a custom image containing your configuration. A Dockerfile to achieve this may be as simple as:
+
+* Dockerfile
+
 ```
 FROM sonarqube:8.9-community
 COPY sonar-custom-plugin-1.0.jar /opt/sonarqube/extensions/
