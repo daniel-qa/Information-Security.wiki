@@ -38,8 +38,11 @@ In some environments, it may make more sense to prepare a custom image containin
 
 ```
 FROM sonarqube:8.9-community
-RUN /sbin/apk  add git 
-COPY sonar-custom-plugin-1.0.jar /opt/sonarqube/extensions/
+RUN /sbin/apk  add git   # Install Git
+# Wget Sonar Scanner
+wget https://binaries.sonarsource.com/Distribution/sonar-scanner-cli/sonar-scanner-cli-4.7.0.2747-linux.zip
+
+# COPY sonar-custom-plugin-1.0.jar /opt/sonarqube/extensions/
 ```
 You could then build and try the image with something like:
 ```
