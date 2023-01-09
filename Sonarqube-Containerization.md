@@ -25,6 +25,10 @@ We recommend creating volumes for the following directories:
 /opt/sonarqube/logs: log 紀錄
 /opt/sonarqube/extensions: for 3rd party plugins
 ```
+* source code
+```
+code:/opt/sonarqube/code
+```
 
 ## Customized image
 
