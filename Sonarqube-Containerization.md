@@ -67,10 +67,10 @@ docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data sonarqu
 (可以在專案設定中取得以下命令內容)
 ```
 sonar-scanner \
-  -Dsonar.projectKey=test-project \
+  -Dsonar.projectKey=sokrates-analysis \
   -Dsonar.sources=. \
-  -Dsonar.host.url=http://192.168.0.27:9000 \
-  -Dsonar.login=sqp_2e9e00af353fbfb643c075d81f5f971dcc791204
+  -Dsonar.host.url=http://192.168.0.19:9000 \
+  -Dsonar.login=sqp_7912a9658faa452fbc9c7e37459f0bf7b1b5a7ec
 ```
 
 * [SonarQube 操作說明](https://github.com/daniel-qa/Information-Security/wiki/SonarQube-%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E)
