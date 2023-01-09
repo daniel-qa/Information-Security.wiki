@@ -12,7 +12,7 @@
 下载并解压Linux平台的扫描器
 将 bin 目录添加到 PATH 环境变量
 
-在你的电脑上e执行SonarQube扫描
+在你的电脑上执行SonarQube扫描
 使用SonarQube分析是非常简单的。只需要在你的项目目录下执行如下命令。
 ```
 sonar-scanner \
