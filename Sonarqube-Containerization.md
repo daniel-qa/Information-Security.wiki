@@ -59,4 +59,18 @@ docker run --name sonarqube -ti -p 9000:9000 sonarqube
 docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data sonarqube
 ```
 
+
+***
+* Scan code
+
+這裡以手動創建方式說明
+
+```
+sonar-scanner \
+  -Dsonar.projectKey=test-project \
+  -Dsonar.sources=. \
+  -Dsonar.host.url=http://192.168.0.27:9000 \
+  -Dsonar.login=sqp_2e9e00af353fbfb643c075d81f5f971dcc791204
+```
+
 * [SonarQube 操作說明](https://github.com/daniel-qa/Information-Security/wiki/SonarQube-%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E)
