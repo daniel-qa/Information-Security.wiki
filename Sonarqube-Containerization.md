@@ -39,6 +39,9 @@ In some environments, it may make more sense to prepare a custom image containin
 ```
 FROM sonarqube:8.9-community
 RUN /sbin/apk  add git   # Install Git
+RUN /sbin/apk  add unzip  # unzip
+
+
 # Wget Sonar Scanner
 wget https://binaries.sonarsource.com/Distribution/sonar-scanner-cli/sonar-scanner-cli-4.7.0.2747-linux.zip
 
