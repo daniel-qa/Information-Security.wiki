@@ -64,7 +64,7 @@ docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data sonarqu
 * Scan code
 
 這裡以手動創建方式說明
-
+(可以在專案設定中取得以下命令內容)
 ```
 sonar-scanner \
   -Dsonar.projectKey=test-project \
