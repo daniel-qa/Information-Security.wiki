@@ -8,3 +8,8 @@ sudo mkdir -p /home/sonar/postgres/{postgresql,data}
 sudo mkdir -p  /home/sonar/sonarqube/{extensions,logs,data,conf}
 sudo chmod -R 777 /home/sonar/*  # 启动容器映射路径权限问题
 ```
+
+```
+docker pull postgres:12.3
+docker pull sonarqube:7.9.2-community
+```
