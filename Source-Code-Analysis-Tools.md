@@ -9,11 +9,7 @@ https://owasp.org/www-community/Source_Code_Analysis_Tools
 * [Sonarqube Containerization](https://github.com/daniel-qa/Information-Security/wiki/Sonarqube-Containerization)
 
 https://blog.csdn.net/WangYouJin321/article/details/127880214
-1. Pull Require Images
-```
-docker pull postgres
-docker pull sonarqube
-```
+
 
 ***
 
