@@ -34,7 +34,7 @@ We recommend creating volumes for the following directories:
 
 In some environments, it may make more sense to prepare a custom image containing your configuration. A Dockerfile to achieve this may be as simple as:
 
-* Dockerfile
+* [Dockerfile](https://github.com/daniel-qa/Information-Security/blob/main/Sonarqube/Dockerfile/Dockerfile)
 
 ```
 FROM sonarqube:8.9-community
