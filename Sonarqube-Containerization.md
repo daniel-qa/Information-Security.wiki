@@ -27,7 +27,7 @@ We recommend creating volumes for the following directories:
 ```
 * source code
 ```
-code:/opt/sonarqube/code
+/opt/sonarqube/code
 ```
 
 ## Customized image
