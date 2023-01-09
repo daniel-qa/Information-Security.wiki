@@ -61,6 +61,8 @@ docker run --name sonarqube -ti -p 9000:9000 sonarqube
 ```
 ```
 docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data sonarqube
+
+docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data code:/opt/sonarqube/code sonarqube  
 ```
 
 
