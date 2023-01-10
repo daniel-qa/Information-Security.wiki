@@ -15,11 +15,7 @@ RUN sudo apt-get install git -y
 # Install JAVA
 RUN DEBIAN_FRONTEND=noninteractive apt install default-jdk -y
 
-
-
 FROM builder AS build1
 # Install Sonarqube
 
-
-
-'''
+```
