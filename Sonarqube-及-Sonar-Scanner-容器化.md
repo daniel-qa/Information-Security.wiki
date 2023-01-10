@@ -2,7 +2,7 @@
 
 * Dockerfile
 
-'''
+```
 FROM ubuntu:20.04  AS builder
 
 # 安装依赖
@@ -17,5 +17,6 @@ RUN DEBIAN_FRONTEND=noninteractive apt install default-jdk -y
 
 FROM builder AS build1
 # Install Sonarqube
+
 
 ```
