@@ -24,3 +24,29 @@ ADD sonarqube-9.8.0.63668.zip /opt/sonarqube/sonarqube-9.8.0.63668.zip
 ```
 
 * 要新增 sonar 的使用者，資料夾權限要設為 sonar:sonar, 並用 sonar 帳號執行
+
+
+* run_sonarqube.sh
+```
+#!/bin/bash
+
+# Build
+docker build --tag=sonarqube-custom .
+
+cd /opt/sonarqube
+
+pwd
+ls
+
+docker run --name sonarqube -ti -p 9000:9000 --rm sonarqube-custom
+
+#docker run --name sonarqube -ti -p 9000:9000 -v /opt/sonarqube/data:/opt/sonarqube/data -v /opt/sonarqube/code:/opt/sonarqube/code sonarqube-custom
+
+#docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data -v code:/opt/sonarqube/code sonarqube-custom
+
+
+# Run Sonarqube
+#docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data sonarqube
+#docker run --name sonarqube -ti -p 9000:9000 -v data:/opt/sonarqube/data -v code:/opt/sonarqube/code sonarqube-custom
+```
+
