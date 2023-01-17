@@ -17,6 +17,6 @@ RUN DEBIAN_FRONTEND=noninteractive apt install default-jdk -y
 
 FROM builder AS build1
 # Install Sonarqube
-
-
 ```
+
+* 要新增 sonar 的使用者，資料夾權限要設為 sonar:sonar, 並用 sonar 帳號執行
