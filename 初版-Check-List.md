@@ -8,9 +8,9 @@ Static Application Security Testing (SAST) Tool
 
 | Index | Tool | Content | P.S |
 | -------- | -------- | -------- | -------- |
-|  1    | Sonarqube     |  檢測項目   |  |
-|  2    | ESLint     |     |  |
-|  3    | typescript-eslint|     |  |
+|  1    | Sonarqube     |  原始碼檢測   |  |
+|  2    |   |     |  |
+|  3    |  |     |  |
 
 
 
