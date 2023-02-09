@@ -25,6 +25,5 @@
 
 
 * SonarScanner 設定檔
-```
+
 其實 SonarScanner 也可以進行一些客製化的設定檔，這時候就需要建立一個叫 sonar-project.properties 的檔案，這份檔案裡面可以設定一些 SonarScanner 提供的 analysis parameter，由於這些設定參數實在是太多了，所以筆者不會一一介紹，有興趣的讀者可以參考[官網](https://docs.sonarqube.org/latest/analysis/analysis-parameters/)，裡面有所有參數的詳細介紹，整體寫法會像下圖這樣：
-```
