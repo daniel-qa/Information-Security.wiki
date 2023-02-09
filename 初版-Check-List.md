@@ -9,6 +9,9 @@ Static Application Security Testing (SAST) Tool
 | Index | Tool | Content | P.S |
 | -------- | -------- | -------- | -------- |
 |  1    | Sonarqube     |  檢測項目   |  |
+|  2    | ESLint     |     |  |
+|  3    | typescript-eslint|     |  |
+
 
 
 * 檢測主機: 192.168.0.19
