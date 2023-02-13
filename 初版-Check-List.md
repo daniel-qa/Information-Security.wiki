@@ -9,7 +9,7 @@ Static Application Security Testing (SAST) Tool
 | Index | Tool | Content | P.S |
 | -------- | -------- | -------- | -------- |
 |  1    | Sonarqube     |  原始碼檢測   |  |
-|  2    |   |     |  |
+|  2    |  Nessus  | 弱掃工具    | 只需 ip 位置  |
 |  3    |  |     |  |
 
 
