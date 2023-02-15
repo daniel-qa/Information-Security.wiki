@@ -2,7 +2,7 @@
 
 * [Sonarqube 及 Sonar Scanner 容器化](https://github.com/daniel-qa/Information-Security/wiki/Sonarqube-%E5%8F%8A-Sonar-Scanner-%E5%AE%B9%E5%99%A8%E5%8C%96)
 
-* [Sonarqube 自動化導入]()
+* [Sonarqube 自動化導入](https://github.com/daniel-qa/Information-Security/wiki/Sonarqube-%E8%87%AA%E5%8B%95%E5%8C%96%E5%B0%8E%E5%85%A5)
 
 
 * [ESLint](https://eslint.org/docs/latest/use/getting-started)
