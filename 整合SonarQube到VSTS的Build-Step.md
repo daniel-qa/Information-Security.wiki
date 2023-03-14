@@ -1,3 +1,16 @@
+* Concept
+```
+1. 透過工具取得 git 最新版本 Source Code
+
+2. 使用 Sonnarqube Scanner 進行 Analysis
+
+3. 產出分析報告
+
+4.查看歷史紀錄差異
+
+
+```
+
 https://dotblogs.com.tw/aken1215/2016/10/22/182629
 
 
@@ -11,4 +24,5 @@ Azure DevOps Server，舊稱Team Foundation Server（TFS），是一個分布式
 [NuGe](https://www.nuget.org/)
 
 Azure DevOps integration
+
 https://docs.sonarqube.org/9.6/devops-platform-integration/azure-devops-integration/
