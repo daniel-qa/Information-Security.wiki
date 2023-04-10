@@ -1,5 +1,16 @@
 ### Sonarqube 主體服務
 
+* 啟動 sonar 指令　（sonar.sh start )
+
+> 身分先切為 sonar (1000)
+```
+cd /opt/sonarqube/sonarqube-9.8.0.63668/bin/linux-x86-64
+
+./sonar.sh start
+```
+
+
+
 * [產品資安檢測](https://github.com/daniel-qa/Information-Security/wiki/%E7%94%A2%E5%93%81%E8%B3%87%E5%AE%89%E6%AA%A2%E6%B8%AC)
 
 * [Sonarqube 及 Sonar Scanner 容器化](https://github.com/daniel-qa/Information-Security/wiki/Sonarqube-%E5%8F%8A-Sonar-Scanner-%E5%AE%B9%E5%99%A8%E5%8C%96)
