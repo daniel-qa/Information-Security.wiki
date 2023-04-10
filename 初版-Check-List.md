@@ -1,5 +1,6 @@
 # 初版 Check List
 
+* [啟動問題](https://github.com/daniel-qa/Information-Security/wiki/%E5%95%9F%E5%8B%95%E5%95%8F%E9%A1%8C)
 
 ## Source code analysis tools
 ```
@@ -79,6 +80,3 @@ P.S 2 - 用 git clone，先 pull 最新版本至欲掃描的資料夾
 * Analysis Report
 
 
-***
-
-* [啟動問題]
