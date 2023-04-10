@@ -7,7 +7,7 @@ docker run --name sonar -ti -p 9000:9000 --rm sonarqube-custom
 ```
 > 如果要有Source Code 對應
 ```
-docker run --name sonar -ti -p 9000:9000 -v  /root/code:/root/code --rm sonarqube-custom sonarqube-custom 
+docker run --name sonar -ti -p 9000:9000 -v  /root/code:/root/code --rm sonarqube-custom 
 ```
 * 啟動 sonar 指令　（sonar.sh start )
 
