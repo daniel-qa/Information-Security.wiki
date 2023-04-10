@@ -54,7 +54,7 @@ RUN chown -R 1000:1000 /opt/sonarqube/sonarqube-9.8.0.63668
 
 ```
 
-* 要新增 sonar 的使用者，資料夾權限要設為 sonar:sonar, 並用 sonar 帳號執行
+* **要新增 sonar 的使用者，資料夾權限要設為 sonar:sonar, 並用 sonar 帳號執行**
 
 
 * run_sonarqube.sh
