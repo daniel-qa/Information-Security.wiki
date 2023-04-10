@@ -18,7 +18,7 @@ docker是由snap安装的, 这种情况下,docker只在用户目录下拥有读�
 
 ```
 
-* ex
+* EX
 ```
 docker run --name sonar -ti -p 9000:9000 -v  /root/code:/root/code --rm  sonarqube-custom
 ```
