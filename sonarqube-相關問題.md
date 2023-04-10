@@ -26,7 +26,7 @@ docker run --name sonar -ti -p 9000:9000 -v  /root/code:/root/code --rm  sonarqu
 
 ### 掃描到一半，出現語系/字集錯誤
 
-**java.nio.file.InvalidPathException: Malformed input or input contains unmappable characters: **
+**java.nio.file.InvalidPathException: Malformed input or input contains unmappable characters:**
 
 * 執行下列命令，修正語系
 
