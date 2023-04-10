@@ -1,13 +1,15 @@
-
-* [整合SonarQube到VSTS的Build Step](https://github.com/daniel-qa/Information-Security/wiki/%E6%95%B4%E5%90%88SonarQube%E5%88%B0VSTS%E7%9A%84Build-Step)
-
+### Sonarqube 主體服務
 
 * [產品資安檢測](https://github.com/daniel-qa/Information-Security/wiki/%E7%94%A2%E5%93%81%E8%B3%87%E5%AE%89%E6%AA%A2%E6%B8%AC)
 
 * [Sonarqube 及 Sonar Scanner 容器化](https://github.com/daniel-qa/Information-Security/wiki/Sonarqube-%E5%8F%8A-Sonar-Scanner-%E5%AE%B9%E5%99%A8%E5%8C%96)
 
+
+### 流程優化
+
 * [Sonarqube 自動化導入](https://github.com/daniel-qa/Information-Security/wiki/Sonarqube-%E8%87%AA%E5%8B%95%E5%8C%96%E5%B0%8E%E5%85%A5)
 
+* [整合SonarQube到VSTS的Build Step](https://github.com/daniel-qa/Information-Security/wiki/%E6%95%B4%E5%90%88SonarQube%E5%88%B0VSTS%E7%9A%84Build-Step)
 
 * [ESLint](https://eslint.org/docs/latest/use/getting-started)
 
