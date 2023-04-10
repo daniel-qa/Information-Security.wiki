@@ -1,5 +1,14 @@
 ### Sonarqube 主體服務
+* 啟動容器服務
 
+> 單純啟動容器
+```
+docker run --name sonar -ti -p 9000:9000 --rm sonarqube-custom
+```
+> 如果要有Source Code 對應
+```
+docker run --name sonar -ti -p 9000:9000 -v  /root/code:/root/code --rm sonarqube-custom sonarqube-custom 
+```
 * 啟動 sonar 指令　（sonar.sh start )
 
 > 身分先切為 sonar (1000)
