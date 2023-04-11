@@ -10,10 +10,15 @@ SonarQube是一套基於Java開發的程式檢測碼以及品質管理平台。S
 程式碼重複性檢測
 單元測試覆蓋率檢測
 ```
+https://ithelp.ithome.com.tw/articles/10215842
 
 > SonarScanner 其實並不會針對專案執行測試，或者是產生報告，它只是引用報告的數據而已
 
 * 建立 postgres 容器服務
 ```
  docker run -d --name my-postgres -p 8080:5432 -e POSTGRES_PASSWORD=admin postgres
+```
+
+```
+ psql -U postgres -l
 ```
