@@ -22,7 +22,9 @@ https://ithelp.ithome.com.tw/articles/10215842
 ```
  docker run -d --name my-postgres -p 8080:5432 -e POSTGRES_PASSWORD=admin postgres
 ```
+* 查看當前存在的 Database Name
 
+這裡會需要使用 psql 的 -U 參數來指定建立連線的使用者
 ```
  psql -U postgres -l
 ```
