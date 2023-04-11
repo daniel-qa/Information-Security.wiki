@@ -12,6 +12,8 @@ SonarQube是一套基於Java開發的程式檢測碼以及品質管理平台。S
 ```
 https://ithelp.ithome.com.tw/articles/10215842
 
+* 安全疑慮熱點（Security Hotspots）[#](https://monkenwu.github.io/SonarQubeChineseDoc8.1/user-guide/security-hotspots/)
+
 > SonarScanner 其實並不會針對專案執行測試，或者是產生報告，它只是引用報告的數據而已
 
 * 建立 postgres 容器服務
