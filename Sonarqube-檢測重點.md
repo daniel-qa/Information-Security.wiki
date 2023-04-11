@@ -17,6 +17,7 @@ https://ithelp.ithome.com.tw/articles/10215842
 
 * 安全疑慮熱點（Security Hotspots）[#](https://monkenwu.github.io/SonarQubeChineseDoc8.1/user-guide/security-hotspots/)
 
+* 漏洞(Vulnerability)
 
 ### 建立 postgres 容器服務
 ```
