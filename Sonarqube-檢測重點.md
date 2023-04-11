@@ -1,4 +1,4 @@
-**Sonarqube 檢測重點**
+### Sonarqube 檢測重點
 
 甚麽是SonarQube?
 SonarQube是一套基於Java開發的程式檢測碼以及品質管理平台。SonarQube最主要提供了以下的功能。
