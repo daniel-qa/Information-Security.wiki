@@ -28,3 +28,15 @@ docker-compose run --user=root --rm sonarqube chown sonarqube:sonarqube /opt/son
 ```
 
 [SonarQube 文檔在這裡](https://docs.sonarqube.org/latest/)
+
+
+***
+
+```
+  volumes:
+        - ${DATA_PATH_HOST}/sonarqube/conf:/opt/sonarqube/conf
+        - ${DATA_PATH_HOST}/sonarqube/data:/opt/sonarqube/data
+        - ${DATA_PATH_HOST}/sonarqube/logs:/opt/sonarqube/logs
+        - ${DATA_PATH_HOST}/sonarqube/extensions:/opt/sonarqube/extensions
+        - ${DATA_PATH_HOST}/sonarqube/plugins:/opt/sonarqube/lib/bundled-plugins
+```
