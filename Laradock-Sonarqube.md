@@ -31,6 +31,7 @@ docker-compose run --user=root --rm sonarqube chown sonarqube:sonarqube /opt/son
 
 
 ***
+* 資料夾設定 ( Volume )
 
 ```
   volumes:
