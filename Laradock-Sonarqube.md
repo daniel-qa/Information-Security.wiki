@@ -51,3 +51,8 @@ DATA_PATH_HOST=../data
 #~/.laradock/data
 ```
 P.S 要特別注意 data 資料夾的存取權限
+
+* 首次登入
+```
+預設密碼 admin/admin
+```
