@@ -49,3 +49,4 @@ DATA_PATH_HOST=~/.laradock/data
 DATA_PATH_HOST=../data
 #~/.laradock/data
 ```
+要特別注意 data 資料夾的存取權限
