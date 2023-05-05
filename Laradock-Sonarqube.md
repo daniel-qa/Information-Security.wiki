@@ -56,3 +56,11 @@ P.S 要特別注意 data 資料夾的存取權限
 ```
 預設密碼 admin/admin
 ```
+
+* SonarQube Scanner
+
+SonarQube 雖然已經包含 SonarPHP，但必須靠 SonarQube Scanner 才能執行，預設 SonarQube 並沒有包含 Scanner，必須自行安裝。
+
+下載 Scanner
+
+到 [Analyzing with SonarQube Scanner](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner) 下載 Scanner，
