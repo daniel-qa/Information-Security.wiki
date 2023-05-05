@@ -65,5 +65,6 @@ SonarQube 雖然已經包含 SonarPHP，但必須靠 SonarQube Scanner 才能執
 
 到 [Analyzing with SonarQube Scanner](https://docs.sonarqube.org/latest/analyzing-source-code/scanners/sonarscanner/) 下載 Scanner，
 
-將 Scanner 加入環境變數 
+將 Scanner 加入環境變數 /etc/environment
+
 /home/sonar/code/sonar-scanner-4.8.0.2856-linux/bin/
