@@ -41,3 +41,11 @@ docker-compose run --user=root --rm sonarqube chown sonarqube:sonarqube /opt/son
         - ${DATA_PATH_HOST}/sonarqube/plugins:/opt/sonarqube/lib/bundled-plugins
 ```
 DATA_PATH_HOST=~/.laradock/data
+
+
+習慣修改為上一層目錄的 data 資料夾
+```
+# Choose storage path on your machine. For all storage systems
+DATA_PATH_HOST=../data
+#~/.laradock/data
+```
