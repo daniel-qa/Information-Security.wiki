@@ -40,3 +40,4 @@ docker-compose run --user=root --rm sonarqube chown sonarqube:sonarqube /opt/son
         - ${DATA_PATH_HOST}/sonarqube/extensions:/opt/sonarqube/extensions
         - ${DATA_PATH_HOST}/sonarqube/plugins:/opt/sonarqube/lib/bundled-plugins
 ```
+DATA_PATH_HOST=~/.laradock/data
