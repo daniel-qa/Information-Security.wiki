@@ -1,17 +1,17 @@
 https://laradock.io/
 
+* 安裝 SonarQube[#](https://laradock.io/documentation/#install-sonarqube)
 
-
-安裝 SonarQube[#](https://laradock.io/documentation/#install-sonarqube)
 自動代碼審查工具。
 
 SonarQube® 是一種自動代碼審查工具，用於檢測代碼中的錯誤、漏洞和代碼異味。它可以與您現有的工作流程集成，以實現跨項目分支和拉取請求的持續代碼檢查。
+```
 1 - 打開.env文件
 2 - 搜索SONARQUBE_HOSTNAME=sonar.example.com參數
 3 - 將其設置為您的域sonar.example.com
 4 - docker-compose up -d sonarqube
 5 - 打開瀏覽器：http://localhost:9000/
-
+```
 故障排除：
 
 如果遇到數據庫錯誤：
