@@ -1,6 +1,6 @@
 * [Laradock Sonarqube](https://github.com/daniel-qa/Information-Security/wiki/Laradock-Sonarqube)
 
-* Sonarqube Community (https://community.sonarsource.com/?_gl=1*1nzxvh9*_ga*MTc2OTI0NjUyNS4xNjgzMjU1MDAw*_ga_9JZ0GZ5TC6*MTY4MzUxMTc1Ny4xLjEuMTY4MzUxMzQ3MS42MC4wLjA.)
+* [Sonarqube Community](https://community.sonarsource.com/?_gl=1*1nzxvh9*_ga*MTc2OTI0NjUyNS4xNjgzMjU1MDAw*_ga_9JZ0GZ5TC6*MTY4MzUxMTc1Ny4xLjEuMTY4MzUxMzQ3MS42MC4wLjA.)
 
 ***
 ### Sonarqube 主體服務
