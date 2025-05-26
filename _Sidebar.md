@@ -1,1 +1,1 @@
-* [查看監聽狀態]()
+* [查看監聽狀態](https://github.com/daniel-qa/Information-Security/wiki/%E6%9F%A5%E7%9C%8B%E7%9B%A3%E8%81%BD%E7%8B%80%E6%85%8B)
