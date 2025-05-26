@@ -1,1 +1,1 @@
-daniel-qa/Information-Security/wiki/Bak)
+*
