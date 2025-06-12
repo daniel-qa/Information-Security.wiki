@@ -4,7 +4,7 @@
 
 ### 什麼是 WebRTC？
 
-WebRTC（Web Real-Time Communication）是現代瀏覽器內建的一項功能，主要用來實現瀏覽器之間的點對點語音通話、視訊會議或檔案傳輸，不需要中介伺服器。
+**WebRTC（Web Real-Time Communication）是現代瀏覽器內建的一項功能，主要用來實現瀏覽器之間的點對點語音通話、視訊會議或檔案傳輸，不需要中介伺服器**。
 
 常見支援 WebRTC 的瀏覽器有：
 
