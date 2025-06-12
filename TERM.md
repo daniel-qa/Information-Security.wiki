@@ -198,6 +198,10 @@ VPN 類型：選擇 VPN 協議（常用的有 PPTP、L2TP/IPsec、SSTP 或 IKEv2
 如果你使用的是第三方 VPN 服務，也可以安裝他們提供的專用 App，設定會更簡單
 
 ***
+
 **Disable non-proxied UDP (force proxy)**
 
 解释： 这个选项是最严格的。WebRTC通常使用UDP进行P2P连接，而UDP有时会绕过VPN/代理，直接暴露您的真实IP。选择这个选项会强制所有WebRTC流量通过您的代理或VPN，从而大大降低IP泄露的风险。
+
+***
+[WebRTC Network Limiter](https://chrome.google.com/webstore/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia?hl=en)是 Google 官方擴充程式，它修補 WebRTC 設定以阻止任何 IP 外洩，同時又不會完全封鎖它的功能。而由於 WebRTC Network Limiter 並不會完全封鎖 WebRTC，因此使用WebRTC的服務仍然可以在您的瀏覽器上運作。
