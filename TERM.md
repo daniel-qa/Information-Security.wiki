@@ -68,3 +68,27 @@ Brave 瀏覽器：
 ## 2. 使用具備 WebRTC 保護的 VPN
 
 某些 VPN（如 NordVPN、ExpressVPN）內建 WebRTC 防洩漏機制，可以加強保護。
+
+
+
+## STUN 
+
+### STUN 在 WebRTC 中的角色
+
+**WebRTC 要讓兩個瀏覽器直接溝通，就必須知道彼此的 IP。因為多數使用者在 NAT 後面，無法直接看到彼此的公眾 IP。**
+
+**STUN 就是 WebRTC 中的一部分，用來解決這個問題：**
+
+幫助取得自己的公眾 IP
+
+判斷 NAT 是否支援 P2P 連線
+
+**這個查詢會繞過 VPN 保護，造成 WebRTC 洩漏**
+
+### ⚠ STUN 如何造成隱私問題？
+
+**STUN 查詢是在本機瀏覽器執行的 JavaScript 中發出的，VPN 無法攔截或改寫這個請求。**
+
+**網站只要用一小段 JavaScript，就能讓你的瀏覽器查出自己的真實 IP 並回傳給它。**
+
+**這就是所謂的 WebRTC 洩漏。**
