@@ -2,7 +2,8 @@
 
 ## WebRTC Leak
 
-什麼是 WebRTC？
+### 什麼是 WebRTC？
+
 WebRTC（Web Real-Time Communication）是現代瀏覽器內建的一項功能，主要用來實現瀏覽器之間的點對點語音通話、視訊會議或檔案傳輸，不需要中介伺服器。
 
 常見支援 WebRTC 的瀏覽器有：
@@ -27,6 +28,7 @@ Safari（部分支援）
 隱私遭到洩漏，特別是在地理位置或匿名瀏覽時
 
 🧪 怎麼檢查自己有沒有 WebRTC 洩漏？
+
 你可以透過以下網站進行測試：
 
 https://browserleaks.com/webrtc
@@ -60,5 +62,6 @@ Brave 瀏覽器：
 
 進入「設定」>「隱私與安全」>「安全性」> 關閉 WebRTC 傳輸非代理 IP
 
-2. 使用具備 WebRTC 保護的 VPN
+## 2. 使用具備 WebRTC 保護的 VPN
+
 某些 VPN（如 NordVPN、ExpressVPN）內建 WebRTC 防洩漏機制，可以加強保護。
