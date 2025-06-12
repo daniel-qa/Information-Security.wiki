@@ -205,3 +205,16 @@ VPN 類型：選擇 VPN 協議（常用的有 PPTP、L2TP/IPsec、SSTP 或 IKEv2
 
 ***
 [WebRTC Network Limiter](https://chrome.google.com/webstore/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia?hl=en)是 Google 官方擴充程式，它修補 WebRTC 設定以阻止任何 IP 外洩，同時又不會完全封鎖它的功能。而由於 WebRTC Network Limiter 並不會完全封鎖 WebRTC，因此使用WebRTC的服務仍然可以在您的瀏覽器上運作。
+
+***
+不用 VPN 就這樣也可以
+
+目前你沒有 VPN，但：
+
+WebRTC 沒有洩漏（✔️ 沒問題）
+
+DNS 查詢不是走 ISP，而是 Cloudflare（✔️ 更隱私）
+
+沒有顯示任何額外的本地 IP、IPv6（✔️）
+
+所以你沒有安全問題或洩漏問題，只是屬於「未加遮蔽的原始上網狀態」
