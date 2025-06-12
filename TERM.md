@@ -196,3 +196,8 @@ VPN 類型：選擇 VPN 協議（常用的有 PPTP、L2TP/IPsec、SSTP 或 IKEv2
 若 VPN 伺服器需要額外的設定（例如憑證或預共享金鑰），需要在「VPN 類型」選擇 L2TP/IPsec 並輸入金鑰（通常由管理員提供）
 
 如果你使用的是第三方 VPN 服務，也可以安裝他們提供的專用 App，設定會更簡單
+
+***
+**Disable non-proxied UDP (force proxy)**
+
+解释： 这个选项是最严格的。WebRTC通常使用UDP进行P2P连接，而UDP有时会绕过VPN/代理，直接暴露您的真实IP。选择这个选项会强制所有WebRTC流量通过您的代理或VPN，从而大大降低IP泄露的风险。
